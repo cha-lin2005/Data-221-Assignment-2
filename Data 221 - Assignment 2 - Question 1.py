@@ -1,5 +1,5 @@
 sample_text_file_object = open(
-    "C:/Users/chael/PyCharmMiscProject/Data 211/Data 221 - Assignment 2/sample-file.txt",
+    "sample-file.txt",
     mode="r"
 )
 entire_text_file_content_as_string = sample_text_file_object.read()
